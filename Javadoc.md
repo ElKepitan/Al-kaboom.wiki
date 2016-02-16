@@ -1,0 +1,1 @@
+Javadoc-a hemen dago: [Javadoc](http://porobu.github.io/Al-kaboom/Al-kaboom/)
