@@ -1,0 +1,1 @@
+Programa exekutatu baino lehen zure ordenagailuan [Java 8](https://www.java.com/es/download/) instalatuta izan behar duzu. .jar fitxategi exekutagarria [relesases](https://github.com/Porobu/Al-kaboom/releases) ataletik jaitsi dezakezu. Al-Kaboom exekutatzeko bakarrik .jar fitxategia ireki behar duzu eta pantailako instrukzioak jarraitu.
