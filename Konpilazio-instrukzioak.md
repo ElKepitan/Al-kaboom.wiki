@@ -1,6 +1,6 @@
 Al-kaboom konpilatzeko honakoak behar dituzu:
 * [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Eclipse Mars R1](https://www.eclipse.org/downloads/)
+* [Eclipse Mars R2](https://www.eclipse.org/downloads/)
 
 Baita ere Al-kaboom programak ondorengo liburutegiak behar ditu:
 * Commons-Lang 3.4
