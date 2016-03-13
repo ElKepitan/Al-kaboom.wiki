@@ -3,7 +3,8 @@ Al-kaboom konpilatzeko honakoak behar dituzu:
 * [Eclipse Mars R1](https://www.eclipse.org/downloads/)
 
 Baita ere Al-kaboom programak ondorengo liburutegiak behar ditu:
-* Momentuz bat ere ez, PERO YA NECESITARA.
+* Commons-Lang 3.4
+* SQLite JDBC 3.8.11.2
 
 Eclipsen programa konpilatzeko:
 * Kode biltegia klonatu EGit erabiliz
