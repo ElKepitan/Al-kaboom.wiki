@@ -9,5 +9,4 @@ Baita ere Al-kaboom programak ondorengo liburutegiak behar ditu:
 Eclipsen programa konpilatzeko:
 * Kode biltegia klonatu EGit erabiliz
 * Proiektua inportatu
-* Beharrezko liburutegiak inportatu
 * Klase nagusia exekutatu, hau [/Al-kaboom/src/si/alkaboom/backend/Nagusia.java](https://github.com/Porobu/Al-kaboom/blob/master/Al-kaboom/src/si/alkaboom/backend/Nagusia.java) da
